@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "647943436915",
+    "project_id": "application-7ea83",
+    "storage_bucket": "application-7ea83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647943436915:android:5b46f626ef7cbc65ee8806",
+        "android_client_info": {
+          "package_name": "uz.nargiz.book"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "647943436915-5rk2vapubb0b1s7t10ltd6rm9lnf0nmp.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "uz.nargiz.book",
+            "certificate_hash": "aff2b0a2ed439fdba6e169cb0a0adf83f2274d65"
+          }
+        },
+        {
+          "client_id": "647943436915-97aigjh620p9oe9pha14qimk14v2ud85.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaKeT_VPqzjcjF9bZofjUy3-p48z9ybw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "647943436915-97aigjh620p9oe9pha14qimk14v2ud85.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "647943436915-46c42jrpdulhnsbmnqogt330nerrt58b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "uz.nargiz.book"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647943436915:android:cba6ebd19246d55fee8806",
+        "android_client_info": {
+          "package_name": "uz.nargiz.camera"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "647943436915-97aigjh620p9oe9pha14qimk14v2ud85.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaKeT_VPqzjcjF9bZofjUy3-p48z9ybw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "647943436915-97aigjh620p9oe9pha14qimk14v2ud85.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "647943436915-46c42jrpdulhnsbmnqogt330nerrt58b.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "uz.nargiz.book"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
