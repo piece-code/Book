@@ -85,7 +85,7 @@ lib/
 
 1. **Repozitoriyani klonlang:**
    ```bash
-   git clone https://github.com/your-username/book.git
+   git clone https://github.com/piece-code/book.git
    cd book
    ```
 
